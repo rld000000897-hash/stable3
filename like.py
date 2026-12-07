@@ -14,7 +14,7 @@ from telebot import types
 
 # ================= CONFIGURATION =================
 # SECURITY: keep secrets in environment variables instead of hard-coding them.
-BOT_TOKEN = os.getenv("BOT_TOKEN", "8730313708:AAHbFakUltOjDFXsU44lv8V_wRsfwWwaj84")
+BOT_TOKEN = os.getenv("BOT_TOKEN", "8969425954:AAFluY0iF_QrWXXteHLePaFTQvKaXuB5Snk")
 OWNER_IDS = [7210827441]
 
 # Groups where normal users may use the bot.
